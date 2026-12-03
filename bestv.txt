@@ -19,7 +19,7 @@ CCTV16,http://dl.qsaiv.cn:122/ysp.php?id=cctv16
 CCTV17,http://dl.qsaiv.cn:122/ysp.php?id=cctv17
 CCTV13,http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
 📺百视频道,#genre#
-看东方,http://bp-resource-dfl.bestv.cn/155/3/video.m3u8
+东方卫视,http://bp-resource-dfl.bestv.cn/155/3/video.m3u8
 东方卫视4K,http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 百视独播,https://bp-resource-dfl.bestv.cn/944/3/video.m3u8
 百视TV1,https://bp-resource-dfl.bestv.cn/943/3/video.m3u8
