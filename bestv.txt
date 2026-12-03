@@ -1,6 +1,6 @@
 百视TV,#genre#
-东方卫视,http://bp-resource-dfl.bestv.cn/155/3/video.m3u8
-东方卫视,http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
+看东方,http://bp-resource-dfl.bestv.cn/155/3/video.m3u8
+东方卫视4K,http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 百视独播,https://bp-resource-dfl.bestv.cn/944/3/video.m3u8
 百视TV1,https://bp-resource-dfl.bestv.cn/943/3/video.m3u8
 百视TV2,https://bp-resource-dfl.bestv.cn/926/3/video.m3u8
