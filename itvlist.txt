@@ -3,7 +3,7 @@
 更新时间,#genre#
 2026-12-03 18:51:24,http://kakaxi.indevs.in/LOGO/Disclaimer.mp4
 
-央视频道,#genre#
+央视,#genre#
 CCTV1,http://125.42.151.117:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV1,http://125.42.150.191:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV1,http://114.241.110.52:85/tsfile/live/1/1001_1.m3u8?key=txiptv
